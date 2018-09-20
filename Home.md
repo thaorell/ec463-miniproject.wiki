@@ -22,7 +22,7 @@ To see a sample result which processed a video filmed on September 19th, please 
 ![](https://i.imgur.com/qCbS0Dp.png)
 ![](https://i.imgur.com/pIETEkm.jpg)
 
-At times, the algorithm could overcount since the shapes of boxes surrounding cars were not consistent. To reduce the noise, we could feed the Haar Cascading classifier a larger set of training data including negative data (non-vehicle objects with a label indicating that they are not vehicles), or write an algorithm that would store each car as an object until it fades out from the frame. 
+At times, the algorithm could overcount since the shapes of boxes surrounding cars were sometimes inconsistent. To reduce the noise, we could feed the Haar Cascading classifier a larger set of training data including negative data (non-vehicle objects with a label indicating that they are not vehicles), or write an algorithm that would store each car as an object until it fades out from the frame. 
 
 # 5. Challenges
 The main challenge in this project is the limited computing resources. The Raspberry Pi Zero W has a memory of 512MB, which restricts many resource-intensive processes especially that of video processing. Therefore, system performance was considered a priority throughout the project. The team tried to choose the most appropriate and simple algorithm for the video processing to fit the Pi’s limited resources and prevent overstressing. However, processing videos on the Pi, with Pi Desktop enabled, was slow because of memory shortage.
@@ -31,7 +31,7 @@ We also spent some time to connect the Pi to the Internet. As the Pi had some se
 
 # 6. Conclusions
 Despite the limited capabilities of the device, the team successfully implemented a system to detect and count vehicles, as well as calculating the rates of traffic around Boston University. 
-The work was distributed among both students in the team, with Mohammad handling the hardware setup and Charles programming and configuring the Raspberry Pi. Both members learned valuable lessons about using Raspberry Pi and using the Linux kernel. 
+The work was distributed among both students in the team, with Mohammad handling the hardware setup and Charles programming and configuring the Raspberry Pi. Both members learned valuable lessons about using Raspberry Pi and using the Linux kernel, as well some basic knowledge for machine learning and the Internet of Things. We hope this project can inspire further environmental efforts to curb down greenhouse emissions. 
 
 (1)  https://github.com/andrewssobral/vehicle_detection_haarcascades/
 
