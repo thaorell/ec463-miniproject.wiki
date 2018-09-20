@@ -16,7 +16,7 @@ In the program, the team did not write a user defined function, because the code
 The program is around 85% accurate. Often times, the algorithm is able to accurately calculate the rate of cars passing by the Massachusetts Turnpike. 
 ![](https://i.imgur.com/m4yWkYN.png)
 
-In different experiments, we measured car rates at different times throughout the day, and found it peaks during rush hours (~9.67 cars per second). During regular hours, it ranges from 0.98 to 2.5 cars per seconds. 
+To see a sample result which processed a video filmed on September 19th, please see video_result.mov. In different experiments, we measured car rates at different times throughout the day, and found it peaks during rush hours (~9.67 cars per second). During regular hours, it ranges from 0.98 to 2.5 cars per seconds. 
 
 ![](https://i.imgur.com/qCbS0Dp.png)
 ![](https://i.imgur.com/pIETEkm.jpg)
