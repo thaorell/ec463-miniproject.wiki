@@ -33,3 +33,5 @@ We also spent some time to connect the Pi to the Internet. As the Pi had some se
 Despite the limited capabilities of the device, the team successfully implemented a system to detect and count vehicles, as well as calculating the rates of traffic around Boston University. 
 The work was distributed among both students in the team, with Mohammad handling the hardware setup and Charles programming and configuring the Raspberry Pi. Both members learned valuable lessons about using Raspberry Pi and using the Linux kernel. 
 
+(1)  https://github.com/andrewssobral/vehicle_detection_haarcascades/
+
