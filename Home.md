@@ -7,15 +7,19 @@ Because live video processing was not a requirement in the project, a video of t
 
 # 3. Algorithm
 There are many car detection and counting algorithms on Github which we learned from. The car detection algorithm we decided to use was succinct and functional, but it doesn’t have a counter, so the team has to write an algorithm for vehicle counting based on the available car detection algorithm. 
+
 In the program, OpenCV loads a Haar Cascade classifier using a file, cars.xml, that contains many training data with information and shapes of vehicles. This would train the program to learn about objects that are closely related to a vehicle. After that, it starts looping through each frame of the video and detecting cars using the cascade classifier that was mentioned before. For each vehicle detected, a box will be drawn around the vehicle. In order to count vehicles passing in the video, we drew a line and increment the counter every time the bottom left corner of the vehicle passes the line. And the rate of cars passing by was calculated by dividing the counter by the overall relapsed time (in seconds). Overall, it is a simple but efficient algorithm to count vehicles in motions.
+
 In the program, the team did not write a user defined function, because the code was fairly simple and did not require any reusability. Moving forward, if this mini project is converted to a full-scale traffic monitoring device, it will surely need reusable functions, where one function can call another one and so on. Another reason is debugging, as fixing errors in a large and complex piece of code requires a lot of difficult efforts comparing to in smaller functions. 
 
 # 4. Result
-	The program is around 85% accurate. Often times, the algorithm is able to accurately calculate the rate of cars passing by the Massachusetts Turnpike. 
+The program is around 85% accurate. Often times, the algorithm is able to accurately calculate the rate of cars passing by the Massachusetts Turnpike. 
+![](https://imgur.com/m4yWkYN)
 
 In different experiments, we measured car rates at different times throughout the day, and found it peaks during rush hours (~9.67 cars per second). During regular hours, it ranges from 0.98 to 2.5 cars per seconds. 
 
-
+![](https://imgur.com/qCbS0Dp)
+![](https://imgur.com/pIETEkm)
 
 At times, the algorithm could overcount since the shapes of boxes surrounding cars were not consistent. To reduce the noise, we could feed the Haar Cascading classifier a larger set of training data including negative data (non-vehicle objects with a label indicating that they are not vehicles), or write an algorithm that would store each car as an object until it fades out from the frame. 
 
