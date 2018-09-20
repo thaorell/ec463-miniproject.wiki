@@ -14,12 +14,12 @@ In the program, the team did not write a user defined function, because the code
 
 # 4. Result
 The program is around 85% accurate. Often times, the algorithm is able to accurately calculate the rate of cars passing by the Massachusetts Turnpike. 
-![](https://imgur.com/m4yWkYN)
+![](https://i.imgur.com/m4yWkYN.png)
 
 In different experiments, we measured car rates at different times throughout the day, and found it peaks during rush hours (~9.67 cars per second). During regular hours, it ranges from 0.98 to 2.5 cars per seconds. 
 
-![](https://imgur.com/qCbS0Dp)
-![](https://imgur.com/pIETEkm)
+![](https://i.imgur.com/qCbS0Dp.png)
+![](https://i.imgur.com/pIETEkm.jpg)
 
 At times, the algorithm could overcount since the shapes of boxes surrounding cars were not consistent. To reduce the noise, we could feed the Haar Cascading classifier a larger set of training data including negative data (non-vehicle objects with a label indicating that they are not vehicles), or write an algorithm that would store each car as an object until it fades out from the frame. 
 
